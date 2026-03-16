@@ -45,7 +45,7 @@ export default function LandingPage() {
         <HeroSplitKpi
           title="Pradhan Mantri Kisan Samman Nidhi (PM-Kisan)"
           description="Direct income support scheme providing ₹6,000 per year (in three installments) to all eligible farmer families across India. Simple registration, transparent benefits, government-backed security."
-          background={{ variant: "aurora" }}
+          background={{ variant: "radial-gradient" }}
           kpis={[
             { value: "₹6,000", label: "Annual Support per Farmer" },
             { value: "3 Installments", label: "Quarterly Benefits" },
@@ -229,7 +229,7 @@ export default function LandingPage() {
             { text: "Official PM-Kisan Portal", href: "https://pmkisan.gov.in" },
             { text: "Find Your CSC", href: "https://pmkisan.gov.in" }
           ]}
-          background={{ variant: "aurora" }}
+          background={{ variant: "radial-gradient" }}
           useInvertedBackground={true}
         />
       </div>
